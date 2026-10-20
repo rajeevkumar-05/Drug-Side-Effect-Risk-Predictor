@@ -1,0 +1,14 @@
+{
+  "name": "Original medicine catalogue",
+  "description": "CSV supplied with the original student project; reportedly acquired from Kaggle.",
+  "source_url": null,
+  "license": "Not established",
+  "source_updated_at": null,
+  "jurisdiction": "Not verified; includes Indian medicine brands",
+  "limitations": [
+    "Original source URL, license, and publication date have not been established.",
+    "Side effects and uses are unstructured text and are displayed without invented boundaries.",
+    "Review percentages are user-review data, not clinical effectiveness or safety scores.",
+    "No patient-level outcomes, adverse-effect probabilities, or verified interaction data are included."
+  ]
+}

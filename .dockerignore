@@ -1,0 +1,12 @@
+.git
+.venv
+.runtime
+.audit_tmp
+__pycache__
+**/__pycache__
+tests
+*.md
+*.pkl
+*.xgb
+.env
+.streamlit/secrets.toml
